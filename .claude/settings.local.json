@@ -1,7 +1,0 @@
-{
-  "permissions": {
-    "allow": [
-      "Bash(Remove-Item \"c:\\\\Users\\\\albio\\\\Downloads\\\\chapter19_sample\\\\sample\\\\01_minimal_rag.py\", \"c:\\\\Users\\\\albio\\\\Downloads\\\\chapter19_sample\\\\sample\\\\02_embedding_search.py\", \"c:\\\\Users\\\\albio\\\\Downloads\\\\chapter19_sample\\\\sample\\\\03_chroma_vectorstore.py\", \"c:\\\\Users\\\\albio\\\\Downloads\\\\chapter19_sample\\\\sample\\\\04_chunking.py\", \"c:\\\\Users\\\\albio\\\\Downloads\\\\chapter19_sample\\\\sample\\\\05_langchain_lcel_rag.py\", \"c:\\\\Users\\\\albio\\\\Downloads\\\\chapter19_sample\\\\sample\\\\06_hybrid_rag.py\")"
-    ]
-  }
-}
